@@ -46,27 +46,6 @@ const LandingPageComponent = ()=>{
           './icons/iconGIT.svg',
           './icons/iconFigma.svg',
         ]
-      },
-      {
-        titulo:'Polserial',
-        icono_titulo:'./imagenes_proyectos_dev/iconPolSerial.ico',
-        descripcion:'app para comunicacion serial',
-        imagen:'./imagenes_proyectos_dev/PolSerial.png',
-        tecnologias:[
-          './icons/arduino.png',
-          './icons/iconCSharp.svg',
-          './icons/iconCPlusPlus.svg',
-        ]
-      },{
-        titulo:'Control peliculas',
-        icono_titulo:'./icons/iconJava.svg',
-        descripcion:'Sistema de gestión de inventario para la renta de peliculas.',
-        imagen:'./imagenes_proyectos_dev/controlPeliculas.png',
-        tecnologias:[
-          './icons/iconJava.svg',
-          './icons/iconSQL.svg',
-          './icons/iconGIT.svg',
-        ]
       },{
         titulo:'CZ',
         icono_titulo:'./imagenes_proyectos_dev/iconCZPRO.svg',
@@ -82,27 +61,6 @@ const LandingPageComponent = ()=>{
           './icons/iconPython.svg',
           './icons/iconGIT.svg',
           './icons/iconFigma.svg',
-        ]
-      },{
-        titulo:'Domotica',
-        icono_titulo:'./imagenes_proyectos_dev/iconDomotica.ico',
-        descripcion:'Sistema de control de luces para mi hogar.',
-        imagen:'./imagenes_proyectos_dev/domotica.png',
-        tecnologias:[
-          './icons/arduino.png',
-          './icons/iconCSharp.svg',
-          './icons/iconCPlusPlus.svg',
-          './icons/iconFirebase.svg',
-        ]
-      },{
-        titulo:'Dron',
-        icono_titulo:'./imagenes_proyectos_dev/iconDron.ico',
-        descripcion:'Sistema de control motores de dron.',
-        imagen:'./imagenes_proyectos_dev/dron.png',
-        tecnologias:[
-          './icons/arduino.png',
-          './icons/iconCSharp.svg',
-          './icons/iconCPlusPlus.svg',
         ]
       },{
         titulo:'Estación',
@@ -121,6 +79,53 @@ const LandingPageComponent = ()=>{
           './icons/iconNodeJS.svg',
           './icons/iconGIT.svg',
           './icons/iconFigma.svg',
+        ]
+      },
+      {
+        titulo:'Polserial',
+        icono_titulo:'./imagenes_proyectos_dev/iconPolSerial.ico',
+        descripcion:'app para comunicacion serial',
+        imagen:'./imagenes_proyectos_dev/PolSerial.png',
+        tecnologias:[
+          './icons/arduino.png',
+          './icons/iconCSharp.svg',
+          './icons/iconCPlusPlus.svg',
+        ]
+      },{
+        titulo:'Domotica',
+        icono_titulo:'./imagenes_proyectos_dev/iconDomotica.ico',
+        descripcion:'Sistema de control de luces para mi hogar.',
+        imagen:'./imagenes_proyectos_dev/domotica.png',
+        tecnologias:[
+          './icons/arduino.png',
+          './icons/iconCSharp.svg',
+          './icons/iconCPlusPlus.svg',
+          './icons/iconFirebase.svg',
+        ]
+      },{
+        titulo:'Lecheria Cienega Jerez',
+        icono_titulo:'./imagenes_proyectos_dev/iconLecheriaCienegaJerez.svg',
+        descripcion:'Sistema para la gestion de compras y ventas de una empresa de lacteos.',
+        imagen:'./imagenes_proyectos_dev/lecheriaCienegaJerez.png',
+        tecnologias:[
+          './icons/iconDocker.svg',
+          './icons/iconPostgreSQL.svg',
+          './icons/iconDjango.svg',
+          './icons/iconJS.svg',
+          './icons/iconTensorFlow.svg',
+          './icons/iconPython.svg',
+          './icons/iconGIT.svg',
+          './icons/iconFigma.svg',
+        ]
+      },{
+        titulo:'Dron',
+        icono_titulo:'./imagenes_proyectos_dev/iconDron.ico',
+        descripcion:'Sistema de control motores de dron.',
+        imagen:'./imagenes_proyectos_dev/dron.png',
+        tecnologias:[
+          './icons/arduino.png',
+          './icons/iconCSharp.svg',
+          './icons/iconCPlusPlus.svg',
         ]
       },{
         titulo:'Finanzas X',
@@ -169,6 +174,16 @@ const LandingPageComponent = ()=>{
           './icons/iconFirebase.svg',
         ]
       },{
+        titulo:'Control peliculas',
+        icono_titulo:'./icons/iconJava.svg',
+        descripcion:'Sistema de gestión de inventario para la renta de peliculas.',
+        imagen:'./imagenes_proyectos_dev/controlPeliculas.png',
+        tecnologias:[
+          './icons/iconJava.svg',
+          './icons/iconSQL.svg',
+          './icons/iconGIT.svg',
+        ]
+      },{
         titulo:'Sistema de control de luces',
         icono_titulo:'./imagenes_proyectos_dev/iconLampara.png',
         descripcion:'Sistema para el control de luces creado totalmente por mi.',
@@ -176,21 +191,6 @@ const LandingPageComponent = ()=>{
         tecnologias:[
           './icons/iconJS.svg',
           './icons/iconNodeJS.svg',
-        ]
-      },{
-        titulo:'Lecheria Cienega Jerez',
-        icono_titulo:'./imagenes_proyectos_dev/iconLecheriaCienegaJerez.svg',
-        descripcion:'Sistema para la gestion de compras y ventas de una empresa de lacteos.',
-        imagen:'./imagenes_proyectos_dev/lecheriaCienegaJerez.png',
-        tecnologias:[
-          './icons/iconDocker.svg',
-          './icons/iconPostgreSQL.svg',
-          './icons/iconDjango.svg',
-          './icons/iconJS.svg',
-          './icons/iconTensorFlow.svg',
-          './icons/iconPython.svg',
-          './icons/iconGIT.svg',
-          './icons/iconFigma.svg',
         ]
       },{
         titulo:'Sistema de gestion de respiradores',
