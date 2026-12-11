@@ -334,47 +334,47 @@ const LandingPageComponent = ()=>{
       },{
         titulo:'El principe maquiavelo',
         icono_titulo:'./autores_libros/maquiavelo.png',
-        descripcion:'corto pero profundo.',
+        descripcion:'Una historia bastanta, productiva y a la vez triste por que nos hace entender las capacidades del hombre y ademas de las capacidades de un hombre frustado y hasta que punto puede llegar su frustración.',
       },{
         titulo:'Etica nicomaquea',
         icono_titulo:'./autores_libros/aristoteles.png',
-        descripcion:'Corto pero profundo.',
+        descripcion:'Una serie de aprendisajes que nos llevan al entendimiento de llevar una vida sencilla y que debemos aprender a ver la vida siempre de las 2 perspectivas y elegir un punto medio, para con ello tener un entendimiento completo de nuestras decisciones.',
       },{
         titulo:'El anticristo',
         icono_titulo:'./autores_libros/nietzsche.png',
-        descripcion:'Corto pero profundo.',
+        descripcion:'Nos cuenta varios sucesos de la historia algo perturbadores y con ello nos da un entendimiento del por que el titulo del libro, aunque ciertos analistas no comprenden el libro se debe tener cuidado para no tener dichas interpretaciones en la menta a la hora de la lectura, para con ello poder escuchar correctamente a lo que dice el autor y con ello el gran aporte que da al entendimiento de las religiones modernas.',
       },{
         titulo:'Los retos de la educación en la modernidad liquida',
         icono_titulo:'./autores_libros/bauman.png',
-        descripcion:'Corto pero profundo.',
+        descripcion:'Es un gran punto de vista para el entendimiento de la educación moderna, y las perturbadoras cosas que se avecinan en el futuro por la falta de una buena educación y la falta de buenas relacioens humanas.',
       },{
         titulo:'Asi hablo zaratrusta',
         icono_titulo:'./autores_libros/nietzsche.png',
-        descripcion:'Corto pero profundo.',
+        descripcion:'Una historia algo repetitiva pero creo que es aproposito para detallar los puntos importantes y relevantes de la vida que para el hombre son dificiles de ver por las grandes distracciones que el mismo invento.',
       },{
         titulo:'La etica protestante y el espiritu del capitalismo',
         icono_titulo:'./autores_libros/max_weber.png',
-        descripcion:'Corto pero profundo.',
+        descripcion:'Nos habla sobre como los sistemas de creencias nos pueden relegar hacia una clase social y las implicaciones de ello, de esto partiendo de las creencias religiosas y lo que provoca el capital en los individuos y sus comportamientos y creencias.',
       },{
         titulo:'Amor liquido',
         icono_titulo:'./autores_libros/bauman.png',
-        descripcion:'Corto pero profundo.',
+        descripcion:'Una gran historia que te provocará una angustia, pero despues de comprender ciertas cosas te mostrara lo que realmente es importante y la importancia de buscar relacioenes humanas reales y no las que solo son transaccionales.',
       },{
         titulo:'Critica del juicio',
         icono_titulo:'./autores_libros/kant.png',
-        descripcion:'Corto pero profundo.',
+        descripcion:'Nos pone a produndizar de como es que llegamos a emitir jucios del todo, y ciertos puntos de vista generales de como deberiamos emitir juicios apartir de analizar nuestros pensamientos.',
       },{
         titulo:'La nausea',
         icono_titulo:'./autores_libros/sartre.png',
-        descripcion:'Corto pero profundo.',
+        descripcion:'Nos cuenta una historia bastante triste al incio pero a medida que avanza se esclarecen las cosas, y nos da a entender las cosas que son relevantes para nuestra convivenncia en este mundo.',
       },{
         titulo:'Psicopolitica',
         icono_titulo:'./autores_libros/han.png',
-        descripcion:'Corto pero profundo.',
+        descripcion:'Nos habla de grandes metodos de manipulación que han sido usados en la politica moderna para el control de las masas y con ello obtener objetivos politicos y sociales.',
       },{
         titulo:'El amor las mujeres y la muerte',
         icono_titulo:'./autores_libros/schopenhauer.png',
-        descripcion:'Corto pero profundo.',
+        descripcion:'El autor nos cuenta sobre su entendimiento de las distintas cosas como lo son el amor las mujeres y la muerte y su interrelación para nuestro pasaje de la vida, obviamente en palabras del autor, ya que algunas cosas no son adaptables el siglo 21 ya que hace uso de pensamientos machistas y controladores que es su epoca eran racionales, cosa que hoy en dia no son buenos para nuestra actualidad.',
       },{
         titulo:'Mundo consumo',
         icono_titulo:'./autores_libros/bauman.png',
